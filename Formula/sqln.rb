@@ -1,8 +1,8 @@
 class Sqln < Formula
   desc "Terminal database client with SQL consoles and a results grid"
   homepage "https://github.com/toninho09/sqln"
-  url "https://github.com/toninho09/sqln/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "71a932e2238c613aca672efe20f22585c78f6aa3e7db61ce54de6f72b0d9f3b9"
+  url "https://github.com/toninho09/sqln/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "9f7e8f089a617128a90c39e91a2ba280cd8b17e93ed49d3b7f63741b55450365"
   license any_of: ["MIT", "Apache-2.0"]
 
   head do
@@ -19,8 +19,8 @@ class Sqln < Formula
   # The other platforms build the source archive.
   on_macos do
     on_arm do
-      url "https://github.com/toninho09/sqln/releases/download/v0.6.0/sqln-0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "24f6d7148a5f950bffc72d5b60174d7168f087fb975e8d34eb0294b4ea1c9a23"
+      url "https://github.com/toninho09/sqln/releases/download/v0.7.0/sqln-0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b94fdf07f2cfd3fe08b6c843e980342e4e52ffb314a809c906d099e6f7b78a23"
     end
     on_intel do
       depends_on "cmake" => :build
