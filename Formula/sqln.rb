@@ -1,8 +1,8 @@
 class Sqln < Formula
   desc "Terminal database client with SQL consoles and a results grid"
   homepage "https://github.com/toninho09/sqln"
-  url "https://github.com/toninho09/sqln/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "df3e1f710d914daf338358999528c0df3d2a0e4ffcf8e4cb3cf0dc405e138aae"
+  url "https://github.com/toninho09/sqln/archive/refs/tags/v0.7.2.tar.gz"
+  sha256 "bedd639c0470585b5b80b7c5e32a6960f1325ea6e36d2b1b5840a53958141f13"
   license any_of: ["MIT", "Apache-2.0"]
 
   head do
