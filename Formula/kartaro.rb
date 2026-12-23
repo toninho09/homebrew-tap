@@ -1,8 +1,8 @@
 class Kartaro < Formula
   desc "Native kanban board shared by humans and AI agents, with MCP"
   homepage "https://github.com/toninho09/kartaro"
-  url "https://github.com/toninho09/kartaro/releases/download/v0.3.0/kartaro-0.3.0-aarch64-apple-darwin.tar.gz"
-  sha256 "c59c56f23bdf76199dfbae65a015a805e9f0b45398f6505c4596e913fe2bc7f4"
+  url "https://github.com/toninho09/kartaro/releases/download/v0.4.0/kartaro-0.4.0-aarch64-apple-darwin.tar.gz"
+  sha256 "e740cd31a34d66adb4e41da8f84c24b4f9c2b5c82c322458eb9dcfedce55c051"
   license any_of: ["MIT", "Apache-2.0"]
 
   # The release has a binary for macOS arm64 only. The source needs the beta channel of Rust.
