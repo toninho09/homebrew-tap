@@ -1,6 +1,6 @@
 cask "kartaro" do
-  version "0.7.1"
-  sha256 "332d55e61c55e592b91430c3e7fb8b4e351d4e17544d54a63fe9886ef005c842"
+  version "0.7.2"
+  sha256 "5c509a630b4a310308fd3754cd8483c65957410e83a3dfa362cd0d5e936c0bf3"
 
   url "https://github.com/toninho09/kartaro/releases/download/v#{version}/kartaro-#{version}-aarch64-apple-darwin.zip"
   name "Kartaro"
